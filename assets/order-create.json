@@ -1,0 +1,159 @@
+{
+  "id": 820982911946154500,
+  "admin_graphql_api_id": "gid://shopify/Order/820982911946154508",
+  "app_id": null,
+  "browser_ip": null,
+  "buyer_accepts_marketing": true,
+  "cancel_reason": "customer",
+  "cancelled_at": "2026-02-06T01:33:53+00:00",
+  "cart_token": null,
+  "checkout_id": null,
+  "checkout_token": null,
+  "client_details": null,
+  "closed_at": null,
+  "company": null,
+  "confirmation_number": null,
+  "confirmed": false,
+  "contact_email": "jon@example.com",
+  "created_at": "2026-02-06T01:33:53+00:00",
+  "currency": "GBP",
+  "current_shipping_price_set": {
+    "shop_money": { "amount": "0.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "0.00", "currency_code": "GBP" }
+  },
+  "current_subtotal_price": "124.96",
+  "current_subtotal_price_set": {
+    "shop_money": { "amount": "124.96", "currency_code": "GBP" },
+    "presentment_money": { "amount": "124.96", "currency_code": "GBP" }
+  },
+  "current_total_additional_fees_set": null,
+  "current_total_discounts": "0.00",
+  "current_total_discounts_set": {
+    "shop_money": { "amount": "0.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "0.00", "currency_code": "GBP" }
+  },
+  "current_total_duties_set": null,
+  "current_total_price": "124.96",
+  "current_total_price_set": {
+    "shop_money": { "amount": "124.96", "currency_code": "GBP" },
+    "presentment_money": { "amount": "124.96", "currency_code": "GBP" }
+  },
+  "current_total_tax": "0.00",
+  "current_total_tax_set": {
+    "shop_money": { "amount": "0.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "0.00", "currency_code": "GBP" }
+  },
+  "customer_locale": "en",
+  "device_id": null,
+  "discount_codes": [],
+  "duties_included": false,
+  "email": "jon@example.com",
+  "estimated_taxes": false,
+  "financial_status": "voided",
+  "fulfillment_status": null,
+  "landing_site": null,
+  "landing_site_ref": null,
+  "location_id": null,
+  "merchant_business_entity_id": "MTY0ODM2MzcwNjE1",
+  "merchant_of_record_app_id": null,
+  "name": "#9999",
+  "note": null,
+  "note_attributes": [],
+  "number": 234,
+  "order_number": 1234,
+  "order_status_url": "https://hcommerce-development-store.myshopify.com/64836370615/orders/123456abcd/authenticate?key=abcdefg",
+  "original_total_additional_fees_set": null,
+  "original_total_duties_set": null,
+  "payment_gateway_names": ["visa", "bogus"],
+  "phone": null,
+  "po_number": null,
+  "presentment_currency": "GBP",
+  "processed_at": "2026-02-06T01:33:53+00:00",
+  "reference": null,
+  "referring_site": null,
+  "source_identifier": null,
+  "source_name": "web",
+  "source_url": null,
+  "subtotal_price": "114.96",
+  "subtotal_price_set": {
+    "shop_money": { "amount": "114.96", "currency_code": "GBP" },
+    "presentment_money": { "amount": "114.96", "currency_code": "GBP" }
+  },
+  "tags": "tag1, tag2",
+  "tax_exempt": false,
+  "tax_lines": [],
+  "taxes_included": false,
+  "test": true,
+  "token": "123456abcd",
+  "total_cash_rounding_payment_adjustment_set": {
+    "shop_money": { "amount": "0.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "0.00", "currency_code": "GBP" }
+  },
+  "total_cash_rounding_refund_adjustment_set": {
+    "shop_money": { "amount": "0.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "0.00", "currency_code": "GBP" }
+  },
+  "total_discounts": "20.00",
+  "total_discounts_set": {
+    "shop_money": { "amount": "20.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "20.00", "currency_code": "GBP" }
+  },
+  "total_line_items_price": "124.96",
+  "total_line_items_price_set": {
+    "shop_money": { "amount": "124.96", "currency_code": "GBP" },
+    "presentment_money": { "amount": "124.96", "currency_code": "GBP" }
+  },
+  "total_outstanding": "124.96",
+  "total_price": "114.96",
+  "total_price_set": {
+    "shop_money": { "amount": "114.96", "currency_code": "GBP" },
+    "presentment_money": { "amount": "114.96", "currency_code": "GBP" }
+  },
+  "total_shipping_price_set": {
+    "shop_money": { "amount": "10.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "10.00", "currency_code": "GBP" }
+  },
+  "total_tax": "0.00",
+  "total_tax_set": {
+    "shop_money": { "amount": "0.00", "currency_code": "GBP" },
+    "presentment_money": { "amount": "0.00", "currency_code": "GBP" }
+  },
+  "total_tip_received": "0.00",
+  "total_weight": 0,
+  "updated_at": "2026-02-06T01:33:53+00:00",
+  "user_id": null,
+  "billing_address": {
+    "first_name": "Steve",
+    "address1": "123 Shipping Street",
+    "phone": "555-555-SHIP",
+    "city": "Shippington",
+    "zip": "40003",
+    "province": "Kentucky",
+    "country": "United States",
+    "last_name": "Shipper",
+    "address2": null,
+    "company": "Shipping Company",
+    "latitude": null,
+    "longitude": null,
+    "name": "Steve Shipper",
+    "country_code": "US",
+    "province_code": "KY"
+  },
+  "customer": {
+    "id": 115310627314723950,
+    "created_at": null,
+    "updated_at": null,
+    "first_name": "John",
+    "last_name": "Smith",
+    "state": "disabled",
+    "note": null,
+    "verified_email": true,
+    "multipass_identifier": null,
+    "tax_exempt": false,
+    "email": "john@example.com",
+    "phone": null,
+    "currency": "GBP",
+    "tax_exemptions": [],
+    "admin_graphql_api_id": "gid://shopify/Customer/115310627314723954"
+  }
+}
